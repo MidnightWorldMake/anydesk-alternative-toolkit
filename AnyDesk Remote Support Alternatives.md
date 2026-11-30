@@ -26,7 +26,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/bz85m17hMnIQsqD5K">
+  <a href="https://share.google/1KE4xEcZzU38PDfMw">
     <img src="https://img.shields.io/badge/📖%20OPEN%20THE%20GUIDE-1B5E20?style=for-the-badge&logo=google&labelColor=263238&color=AED581" alt="Open the Guide" />
   </a>
 </div>
@@ -88,7 +88,7 @@ Most "alternatives" lists just compare features. **This toolkit teaches you how 
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/bz85m17hMnIQsqD5K">
+  <a href="https://share.google/1KE4xEcZzU38PDfMw">
     <img src="https://img.shields.io/badge/🚀%20START%20THE%20GUIDE-1B5E20?style=for-the-badge&logo=google&labelColor=263238&color=AED581" alt="Start the Guide" />
   </a>
 </div>
@@ -239,7 +239,7 @@ Yes — starts from comparison.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/bz85m17hMnIQsqD5K">
+  <a href="https://share.google/1KE4xEcZzU38PDfMw">
     <img src="https://img.shields.io/badge/⬇️%20OPEN%20THE%20GUIDE-1B5E20?style=for-the-badge&logo=google&labelColor=263238&color=AED581" alt="Open the Guide" />
   </a>
 </div>
